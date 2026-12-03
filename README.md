@@ -37,3 +37,9 @@ SeisBrain/
 ```
 
 后续在 `skills/` 下每新增一个 `<skill-name>/SKILL.md` 子目录，新会话会自动发现，无需复制文件到 `~/.gemini/`。换新电脑时只需 `git clone` 本仓库并配置上述 5 行 `skills.json` 即可完整迁移。
+
+---
+
+## 致谢与版权说明（Credits & Attribution）
+
+- **外部引用技能**：`skills/reframe/` 与 `skills/sharpen/` 引自 **土豆姐 Lauren (@poteto）** 的公开分享: https://x.com/poteto/status/2125029185379008573?a=7Nu6vbMBPAJNhZpO0bs&s=20.
