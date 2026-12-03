@@ -1,0 +1,80 @@
+site_name: SeisBrain
+site_description: Personal Seismic Research Notes (Cortex) & Executable AI Skills
+site_url: https://levcarlo.github.io/SeisBrain/
+repo_url: https://github.com/LevCarlo/SeisBrain
+repo_name: LevCarlo/SeisBrain
+edit_uri: edit/main/
+site_dir: site
+docs_dir: .
+dev_addr: 127.0.0.1:8001
+
+exclude_docs: |
+  .git/
+  .github/
+  .obsidian/
+  site/
+  *.py
+  *.pyc
+  .gitignore
+  mkdocs.yml
+
+theme:
+  name: material
+  font:
+    text: Source Serif 4
+    code: Source Code Pro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+nav:
+  - Home: README.md
+  - Cortex:
+      - 仪器响应反褶积与 PSD 质检原理: cortex/instrument_response_deconvolution.md
+  - Skills:
+      - geo-plot（期刊绘图规范）: skills/geo-plot/SKILL.md
+      - reframe（术语重构）: skills/reframe/SKILL.md
+      - sharpen（问题锐化）: skills/sharpen/SKILL.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true

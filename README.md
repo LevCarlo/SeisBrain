@@ -11,7 +11,7 @@
 ```text
 SeisBrain/
 ├── cortex/              # 个人科研笔记（Cortex：仪器响应、反褶积、PSD/NLNM、ANT、HVSR…）
-├── instruments/         # 跨项目仪器硬件档案（ALLSEIS-3C、SEIS-S20 等实测特性与避坑记录）
+│   └── instrument_response_deconvolution.md
 ├── skills/              # 可执行 AI 科研技能库（Antigravity 通过 ~/.gemini/config/skills.json 自动加载）
 │   ├── geo-plot/        # 期刊级科研绘图美学规范（Tectonophysics / JGR / GJI 风格）
 │   ├── reframe/         # 领域术语重构与跨学科类比（/reframe）

@@ -1,8 +1,9 @@
-# macOS & Python
+# macOS & Python & Docs build
 .DS_Store
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+site/
 
 # Obsidian local transient state
 .obsidian/workspace.json
