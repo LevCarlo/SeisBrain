@@ -22,21 +22,17 @@ SeisBrain/
 
 ---
 
-## Antigravity 技能自动挂载
+## Antigravity 技能挂载
 
-本机通过 `~/.gemini/config/skills.json` 直接指向本仓库的 `skills/` 目录：
+所有技能的真实源文件统一存放在本仓库的 `skills/` 目录（受 Git/GitHub 管理），通过软链接挂载到 `~/.gemini/config/skills/` 供 Antigravity 全局识别：
 
-```json
-{
-  "entries": [
-    {
-      "path": "~/Obsidian/SeisBrain/skills"
-    }
-  ]
-}
+```bash
+for d in ~/Obsidian/SeisBrain/skills/*/; do
+  ln -sfn "${d%/}" ~/.gemini/config/skills/"$(basename "$d")"
+done
 ```
 
-后续在 `skills/` 下每新增一个 `<skill-name>/SKILL.md` 子目录，新会话会自动发现，无需复制文件到 `~/.gemini/`。换新电脑时只需 `git clone` 本仓库并配置上述 5 行 `skills.json` 即可完整迁移。
+换新电脑或新增技能目录后，执行上面这一行命令即可同步生效，不在 `~/.gemini/` 里留任何副本。
 
 ---
 
